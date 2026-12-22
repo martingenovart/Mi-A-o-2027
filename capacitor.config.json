@@ -1,0 +1,9 @@
+{
+  "appId": "ar.miano2027.app",
+  "appName": "Mi Año 2027",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#faf8f4"
+  }
+}

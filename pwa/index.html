@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mi Año 2027</title>
+<meta name="claude:search" content="Planificador anual personal para 2027 en pesos argentinos. Presupuesto mensual con gráficos, calendario con feriados argentinos y fechas festivas, reserva automática para gastos previsibles, fondo de emergencia, inversiones, plan de retiro, misión, visión y objetivos por rol. Incluye metas personales con registro de avances y seguimiento de hábitos con rachas por día y mes. Parecido a una guía de planificación anual con app de finanzas personales.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#faf8f4;--sf:#fff;--tx:#1f2328;--mu:#6b7280;--ac:#d99a00;--g:#2f6f5e;--bd:#e5e1d8;--rd:#c0392b;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17181b;--sf:#212327;--tx:#ececec;--mu:#9aa0a6;--ac:#f0b400;--g:#5fb89f;--bd:#363a40;--rd:#ef6b5b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17181b;--sf:#212327;--tx:#ececec;--mu:#9aa0a6;--ac:#f0b400;--g:#5fb89f;--bd:#363a40;--rd:#ef6b5b;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--sf);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--sf);border-bottom:1px solid var(--bd);padding:10px 14px 0}.headrow{display:flex;align-items:center;justify-content:space-between;gap:8px}.tools{display:flex;gap:6px}.toolbtn{border:1px solid var(--bd);background:var(--bg);border-radius:8px;padding:6px 9px;font-size:12px;font-weight:650;cursor:pointer}
+h1{font-size:19px;margin:0 0 8px}h1 span{color:var(--ac)}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav button{border:0;background:none;color:var(--mu);padding:8px 12px;font:inherit;font-weight:600;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+nav button.on{color:var(--tx);border-color:var(--ac)}
+main{max-width:980px;margin:0 auto;padding:14px}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:14px;margin-bottom:14px}
+h2{font-size:16px;margin:0 0 10px}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.kp div{background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:12px}
+.kp small{color:var(--mu);display:block}.kp b{font-size:19px}
+.pos{color:var(--g)}.neg{color:var(--rd)}.mu{color:var(--mu);font-size:13px}
+input,select,textarea,button{font:inherit;color:var(--tx)}
+input,select,textarea{max-width:100%;box-sizing:border-box;background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:6px 8px;min-width:0}
+textarea{width:100%;min-height:80px;box-sizing:border-box}
+.btn{background:var(--ac);color:#1b1b1b;border:0;border-radius:8px;padding:7px 14px;font-weight:700;cursor:pointer}
+.x{border:0;background:none;color:var(--mu);cursor:pointer;font-size:16px}
+.sc{overflow-x:auto}
+table{border-collapse:collapse;font-size:13px;min-width:100%}
+td,th{padding:3px;text-align:right;white-space:nowrap}th{color:var(--mu);font-weight:600}
+td input[type=number]{width:74px;text-align:right}
+td.nm{text-align:left;position:sticky;left:0;background:var(--sf);min-width:170px}
+td.nm input{width:130px}
+tr.tt td{font-weight:700;border-top:1px solid var(--bd)}td.t{font-weight:600}
+.f{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.ev{display:flex;gap:8px;align-items:center;padding:7px 0;border-top:1px solid var(--bd)}
+.ev .d{width:74px;color:var(--mu);font-size:13px}.ev .n{flex:1}
+.ev.done .n{text-decoration:line-through;color:var(--mu)}
+.tg{font-size:11px;padding:1px 7px;border-radius:9px;border:1px solid currentColor}
+.tf{color:var(--rd)}.td{color:var(--ac)}.tc{color:var(--g)}.tr{color:var(--mu)}.tg2{color:var(--tx)}
+.ev input[type=number]{width:96px}
+.bar{height:9px;background:var(--bd);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--g)}
+.row{display:flex;align-items:center;gap:8px;margin:5px 0;font-size:13px}.row .l{width:130px}.row .bar{flex:1}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.lg{display:flex;gap:14px;font-size:12px;color:var(--mu)}.lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px}
+.ob{display:grid;grid-template-columns:1fr 2fr 2fr 2fr 70px 24px;gap:6px;margin-bottom:6px}
+.ob input{width:100%;box-sizing:border-box}
+@media(max-width:640px){.ob{grid-template-columns:1fr 1fr}main{padding:10px}.card{padding:12px}nav{scrollbar-width:none}nav button{padding:9px 11px;font-size:13px}.kp{grid-template-columns:repeat(2,minmax(0,1fr))}.kp b{font-size:17px}.tools .toolbtn{padding:6px 7px}}
+.hg{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}.dy{width:32px;height:32px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--mu);cursor:pointer;font-size:12px}.dy.on{background:var(--g);color:#fff;border-color:var(--g)}.dy.td0{outline:2px solid var(--ac)}
+</style><link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#d99a00">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+</head><body>
+<header><div class="headrow"><h1>Mi Año <span>2027</span></h1><div class="tools"><button class="toolbtn" onclick="exportData()" aria-label="Crear copia de seguridad">↧ Copia</button><button class="toolbtn" onclick="document.getElementById('restoreFile').click()" aria-label="Restaurar copia">↥ Restaurar</button><button class="toolbtn" onclick="toggleTheme()" aria-label="Cambiar tema" id="themeBtn">◐</button><input id="restoreFile" type="file" accept="application/json,.json" hidden onchange="importData(event)"></div></div><nav id="nav"></nav></header>
+<main id="app"></main>
+<script>
+const MN=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'],KEY='miano2027',z=()=>Array(12).fill(0);
+const TY={f:['Feriado','tf'],d:['Fecha festiva','td'],c:['Cumpleaños','tc'],r:['Recordatorio','tr'],g:['Gasto','tg2']};
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fm=n=>new Intl.NumberFormat('es-AR',{style:'currency',currency:'ARS',maximumFractionDigits:0}).format(n||0);
+const E=[['01-01','Año Nuevo','f'],['01-06','Día de Reyes','d'],['02-08','Carnaval','f'],['02-09','Carnaval','f'],['03-24','Día de la Memoria','f'],['03-25','Jueves Santo (no laborable)','f'],['03-26','Viernes Santo','f'],['03-31','Revisión trimestral T1','r'],['04-02','Malvinas','f'],['05-01','Día del Trabajador','f'],['05-25','Revolución de Mayo','f'],['06-20','Día del Padre','d'],['06-20','Día de la Bandera','f'],['06-21','Güemes (trasladado, a confirmar)','f'],['06-30','Aguinaldo: cobro (1ª cuota)','r'],['06-30','Revisión trimestral T2','r'],['07-09','Día de la Independencia','f'],['07-20','Día del Amigo','d'],['08-15','Día de las Infancias','d'],['08-16','San Martín (trasladado, a confirmar)','f'],['09-30','Revisión trimestral T3','r'],['10-11','Diversidad Cultural (trasladado, a confirmar)','f'],['10-17','Día de la Madre','d'],['11-20','Soberanía Nacional (sábado, a confirmar)','f'],['12-08','Inmaculada Concepción','f'],['12-18','Aguinaldo: cobro (2ª cuota)','r'],['12-24','Nochebuena','d'],['12-25','Navidad','f'],['12-31','Fin de año','d']];
+const def=()=>({inc:[{n:'Sueldo',v:z()},{n:'Otros ingresos',v:z()},{n:'Aguinaldo',v:z()}],exp:['Vivienda','Servicios','Supermercado','Transporte','Salud','Ocio y salidas','Suscripciones'].map(n=>({n,v:z()})),ev:E.map(([d,n,t])=>({d:'2027-'+d,n,t,a:0,x:0})),goals:[{n:'Fondo de emergencia',k:'Emergencia',t:0,s:0,m:0}],ret:{age:30,ra:65,cur:0,mo:0,rate:4},obj:[],mis:'',vis:''});
+let D,tab='res';
+try{D=JSON.parse(localStorage.getItem(KEY))}catch(e){}if(!D)D=def();
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}};
+const num=v=>Number(v)||0,sum=(L,i)=>L.reduce((a,r)=>a+num(r.v[i]),0),yr=r=>r.v.reduce((a,b)=>a+num(b),0);
+function reserve(){const r=z();D.ev.forEach(e=>{if(!(e.a>0)||!e.d.startsWith('2027'))return;const n=Math.max(+e.d.slice(5,7)-1,1);for(let i=0;i<n;i++)r[i]+=e.a/n});return r}
+function tot(){const R=reserve();return MN.map((_,i)=>{const I=sum(D.inc,i),G=sum(D.exp,i),r=R[i],a=D.goals.reduce((x,g)=>x+num(g.m),0);return{I,G,r,a,B:I-G-r-a}})}
+const U=(k,i,f,v,n)=>{D[k][i][f]=n?num(v):v;save();if(n||f=='d')render()},UM=(k,i,m,v)=>{D[k][i].v[m]=num(v);save();render()},del=(k,i)=>{D[k].splice(i,1);save();render()};
+const R2=(f,v)=>{D.ret[f]=num(v);save();render()};
+const RA=(m,v)=>{D.ret.ap=D.ret.ap||z();D.ret.ap[m]=num(v);save();render()};
+function retCalc(){const r=D.ret;r.ap=r.ap||z();const i=Math.pow(1+num(r.rate)/100,1/12)-1,t=new Date(),yy=t.getFullYear(),cm=yy<2027?-1:yy>2027?11:t.getMonth();let b=num(r.cur),tA=0,tI=0,hoy=b;const rows=[];for(let m=0;m<12;m++){const real=num(r.ap[m])>0,pr=!real&&m>cm,a=real?num(r.ap[m]):pr?num(r.mo):0,it=b*i;b+=it+a;tA+=a;tI+=it;rows.push({a,it,b,pr});if(m==cm)hoy=b}return{rows,tA,tI,fin:b,hoy,i,cm}}
+function add(k){const n=$('#n_'+k).value.trim();if(!n)return;D[k].push({n,v:z()});save();render()}
+function addEv(){const d=$('#ed').value,n=$('#en').value.trim();if(!d||!n)return;D.ev.push({d,n,t:$('#et').value,a:num($('#ea').value),x:0});D.ev.sort((a,b)=>a.d.localeCompare(b.d));save();render()}
+function addGoal(){const n=$('#gn').value.trim();if(!n)return;D.goals.push({n,k:$('#gk').value,t:num($('#gt').value),s:0,m:0});save();render()}
+function addObj(){const r=$('#or').value.trim();if(!r)return;D.obj.push({r,o:'',w:'',h:'',p:0});save();render()}
+function barChart(T){const W=600,H=170,p=6,bw=(W-p)/12,mx=Math.max(1,...T.flatMap(t=>[t.I,t.G+t.r+t.a]));let s=`<svg viewBox="0 0 ${W} ${H+20}" width="100%" role="img" aria-label="Ingresos y gastos por mes">`;T.forEach((t,i)=>{const x=p+i*bw,a=t.I/mx*H,b=(t.G+t.r+t.a)/mx*H;s+=`<rect x="${x+3}" y="${H-a}" width="${bw/2-4}" height="${a}" fill="var(--g)" rx="2"/><rect x="${x+bw/2}" y="${H-b}" width="${bw/2-4}" height="${b}" fill="var(--ac)" rx="2"/><text x="${x+bw/2}" y="${H+14}" font-size="10" text-anchor="middle" fill="var(--mu)">${MN[i]}</text>`});return s+'</svg><div class="lg"><span><i style="background:var(--g)"></i>Ingresos</span><span><i style="background:var(--ac)"></i>Gastos, reserva y ahorro</span></div>'}
+function catBars(){const L=D.exp.map(r=>[r.n,yr(r)]).concat([['Reserva eventos',reserve().reduce((a,b)=>a+b,0)],['Aportes a metas',tot().reduce((a,t)=>a+t.a,0)]]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]),m=L[0]?L[0][1]:1;return L.length?L.map(([n,v])=>`<div class="row"><span class="l">${esc(n)}</span><div class="bar"><i style="width:${v/m*100}%;background:var(--ac)"></i></div><span>${fm(v)}</span></div>`).join(''):'<p class="mu">Cargá gastos en Finanzas para ver el reparto anual.</p>'}
+function res(){const T=tot(),I=T.reduce((a,t)=>a+t.I,0),G=T.reduce((a,t)=>a+t.G+t.r+t.a,0),B=I-G,t0=new Date().toISOString().slice(0,10),from=t0<'2027-01-01'?'2027-01-01':t0,nx=D.ev.filter(e=>!e.x&&e.d>=from).slice(0,6);
+return `<div class="kp"><div><small>Ingresos 2027</small><b>${fm(I)}</b></div><div><small>Gastos, reserva y ahorro</small><b>${fm(G)}</b></div><div><small>Balance anual</small><b class="${B<0?'neg':'pos'}">${fm(B)}</b></div><div><small>Tasa de ahorro</small><b>${I?Math.round(B/I*100):0}%</b></div></div>
+<div class="card"><h2>Mes a mes</h2>${barChart(T)}</div>
+<div class="g2"><div class="card"><h2>Próximas fechas</h2>${nx.map(evRow).join('')||'<p class="mu">Sin fechas próximas.</p>'}</div><div class="card"><h2>Gastos del año por categoría</h2>${catBars()}</div></div>
+<div class="card"><h2>Metas personales</h2>${(D.pg||[]).map(g=>`<div class="row"><span class="l">${esc(g.n)}</span><div class="bar"><i style="width:${g.p}%"></i></div><span>${g.p}%</span></div>`).join('')||'<p class="mu">Todavía no cargaste metas personales.</p>'}</div><div class="card"><h2>Metas de ahorro</h2>${D.goals.map(g=>`<div class="row"><span class="l">${esc(g.n)}</span><div class="bar"><i style="width:${Math.min(100,g.t?g.s/g.t*100:0)}%"></i></div><span>${g.t?Math.round(g.s/g.t*100):0}%</span></div>`).join('')}</div>
+<div class="card"><h2>Respaldo</h2><p class="mu">Tus datos se guardan en este navegador y no se sincronizan. Copiá este texto para guardarlo, o pegá uno anterior y tocá Cargar.</p><textarea id="bk">${esc(JSON.stringify(D))}</textarea><div class="f"><button class="btn" onclick="try{D=JSON.parse($('#bk').value);save();render()}catch(e){alert&&0;$('#bkm').textContent='Texto inválido'}">Cargar</button><span id="bkm" class="mu"></span></div></div>`}
+const row=(k,i,r)=>`<tr><td class="nm"><input value="${esc(r.n)}" onchange="U('${k}',${i},'n',this.value)"><button class="x" onclick="del('${k}',${i})" aria-label="Quitar">×</button></td>${r.v.map((v,m)=>`<td><input type="number" value="${v||''}" onchange="UM('${k}',${i},${m},this.value)"></td>`).join('')}<td class="t">${fm(yr(r))}</td></tr>`;
+const tr=(l,a,c)=>`<tr class="tt"><td class="nm">${l}</td>${a.map(v=>`<td class="${c&&v<0?'neg':''}">${fm(v)}</td>`).join('')}<td>${fm(a.reduce((x,y)=>x+y,0))}</td></tr>`;
+let mi=(()=>{const t=new Date(),y=t.getFullYear();return y<2027?0:y>2027?11:t.getMonth()})();
+function mes(){const T=tot()[mi],I=T.I,ev=[],gl=D.goals.filter(g=>num(g.m)>0);D.ev.forEach(e=>{if(!(e.a>0)||!e.d.startsWith('2027'))return;const n=Math.max(+e.d.slice(5,7)-1,1);if(mi<n)ev.push([e.n+' ('+fd(e.d)+')',e.a/n])});const tt=Math.max(I,T.G+T.r+T.a,1),pc=v=>I?' · '+Math.round(v/I*100)+'%':'',seg=(v,c)=>v>0?`<i style="width:${v/tt*100}%;background:${c}"></i>`:'',ln=(l,v,x)=>`<div class="row"><span class="l" style="width:auto;flex:1">${l}</span><b>${fm(v)}</b><span class="mu">${pc(v)}</span></div>${x||''}`,sub=L=>L.map(([n,v])=>`<div class="mu" style="margin:-2px 0 2px 10px">• ${esc(n)}: ${fm(v)}</div>`).join('');
+return `<div class="card"><div class="f" style="margin:0;justify-content:space-between"><button class="btn" onclick="mi=(mi+11)%12;render()" aria-label="Mes anterior">‹</button><h2 style="margin:0">Cómo dividir ${MN[mi]}</h2><button class="btn" onclick="mi=(mi+1)%12;render()" aria-label="Mes siguiente">›</button></div>${I?'':'<p class="mu">Cargá tus ingresos de este mes en la tabla de abajo y acá ves cómo repartirlos.</p>'}<div class="bar" style="display:flex;height:14px;margin:12px 0">${seg(T.G,'var(--mu)')}${seg(T.r,'var(--ac)')}${seg(T.a,'var(--g)')}</div>${ln('Ingresos del mes',I)}${ln('Gastos del mes',T.G)}${ln('Reservar para fechas del año',T.r,sub(ev))}${ln('Aportar a tus metas de ahorro',T.a,sub(gl.map(g=>[g.n,num(g.m)])))}<div class="row" style="border-top:1px solid var(--bd);padding-top:6px"><span class="l" style="width:auto;flex:1">${T.B<0?'Te pasás por':'Te queda libre'}</span><b class="${T.B<0?'neg':'pos'}">${fm(Math.abs(T.B))}</b><span class="mu">${pc(Math.abs(T.B))}</span></div></div>`}
+function fin(){const T=tot();let c=0;const ac=T.map(t=>c+=t.B);
+return mes()+`<div class="card"><h2>Presupuesto 2027</h2><div class="sc"><table><thead><tr><th></th>${MN.map(m=>`<th>${m}</th>`).join('')}<th>Año</th></tr></thead><tbody>
+<tr><td class="nm"><b>Ingresos</b></td></tr>${D.inc.map((r,i)=>row('inc',i,r)).join('')}${tr('Total ingresos',T.map(t=>t.I))}
+<tr><td class="nm"><br><b>Gastos</b></td></tr>${D.exp.map((r,i)=>row('exp',i,r)).join('')}
+<tr><td class="nm"><i>Reserva eventos (auto)</i></td>${T.map(t=>`<td>${fm(t.r)}</td>`).join('')}<td class="t">${fm(T.reduce((a,t)=>a+t.r,0))}</td></tr>
+<tr><td class="nm"><i>Aportes a metas (auto)</i></td>${T.map(t=>`<td>${fm(t.a)}</td>`).join('')}<td class="t">${fm(T.reduce((a,t)=>a+t.a,0))}</td></tr>
+${tr('Total gastos, reserva y ahorro',T.map(t=>t.G+t.r+t.a))}${tr('Balance del mes',T.map(t=>t.B),1)}${tr('Balance acumulado',ac,1)}</tbody></table></div>
+<div class="f"><input id="n_inc" placeholder="Nuevo ingreso"><button class="btn" onclick="add('inc')">Agregar</button><input id="n_exp" placeholder="Nuevo gasto"><button class="btn" onclick="add('exp')">Agregar</button></div></div>
+<div class="card"><h2>Gráfico anual</h2>${barChart(T)}</div><div class="card"><h2>Gastos por categoría</h2>${catBars()}</div>`+finGoals()}
+const evRow=e=>{const i=D.ev.indexOf(e),m=+e.d.slice(5,7)-1,n=Math.max(m,1),dt=new Date(e.d+'T12:00');return `<div class="ev ${e.x?'done':''}"><input type="checkbox" ${e.x?'checked':''} onchange="U('ev',${i},'x',this.checked?1:0,1)" aria-label="Hecho"><span class="d">${dt.toLocaleDateString('es-AR',{weekday:'short',day:'numeric'})}</span><span class="n">${esc(e.n)} <span class="tg ${TY[e.t][1]}">${TY[e.t][0]}</span>${e.a>0?`<br><span class="mu">Ahorrar ${fm(e.a/n)}/mes desde enero · incluido en Finanzas</span>`:''}</span><input type="number" placeholder="$ estimado" value="${e.a||''}" onchange="U('ev',${i},'a',this.value,1)"><button class="x" onclick="del('ev',${i})" aria-label="Quitar">×</button></div>`};
+function cal(){let h=`<div class="card"><h2>Agregar fecha</h2><p class="mu">Poné un monto estimado y la app reparte el ahorro mes a mes hasta esa fecha (se suma a la reserva en Finanzas). Los feriados trasladables y los 3 días puente turísticos se confirman por decreto, ajustalos si cambian.</p><div class="f"><input type="date" id="ed" min="2027-01-01" max="2027-12-31"><input id="en" placeholder="Ej: Cumple de mamá"><select id="et">${Object.entries(TY).map(([k,v])=>`<option value="${k}" ${k=='c'?'selected':''}>${v[0]}</option>`).join('')}</select><input type="number" id="ea" placeholder="$ estimado"><button class="btn" onclick="addEv()">Agregar</button></div></div>`;
+MN.forEach((m,i)=>{const L=D.ev.filter(e=>e.d.startsWith('2027')&&+e.d.slice(5,7)-1==i);if(L.length)h+=`<div class="card"><h2>${m} 2027</h2>${L.map(evRow).join('')}</div>`});return h}
+function finGoals(){const T=tot(),ga=T.reduce((a,t)=>a+t.G,0)/12,r=D.ret,R=retCalc(),y=Math.max(0,r.ra-r.age),n2=Math.max(0,y-1)*12,fv=R.fin*Math.pow(1+R.i,n2)+(R.i?r.mo*(Math.pow(1+R.i,n2)-1)/R.i:r.mo*n2);
+return `<div class="card"><h2>Ahorro: fondo de emergencia, inversiones y metas financieras</h2>${ga?`<p class="mu">Referencia: 6 meses de tus gastos son ${fm(ga*6)}.</p>`:''}${D.goals.map((g,i)=>{const f=g.t-g.s;return `<div style="border-top:1px solid var(--bd);padding:10px 0"><div class="f" style="margin:0"><input value="${esc(g.n)}" onchange="U('goals',${i},'n',this.value)"><span class="tg tg2">${esc(g.k)}</span><button class="x" onclick="del('goals',${i})" aria-label="Quitar">×</button></div><div class="f"><label class="mu">Objetivo <input type="number" value="${g.t||''}" onchange="U('goals',${i},'t',this.value,1)"></label><label class="mu">Ahorrado <input type="number" value="${g.s||''}" onchange="U('goals',${i},'s',this.value,1)"></label><label class="mu">Aporte mensual <input type="number" value="${g.m||''}" onchange="U('goals',${i},'m',this.value,1)"></label></div><div class="bar" style="margin-top:8px"><i style="width:${Math.min(100,g.t?g.s/g.t*100:0)}%"></i></div><div class="mu">${g.t?(f>0?`Faltan ${fm(f)}${g.m>0?` · unos ${Math.ceil(f/g.m)} meses al ritmo actual`:''}`:'¡Meta cumplida!'):'Cargá un objetivo'}</div></div>`}).join('')}
+<div class="f"><input id="gn" placeholder="Nueva meta"><select id="gk"><option>Emergencia</option><option>Inversión</option><option>Retiro</option><option>Viaje</option><option>Compra</option></select><input type="number" id="gt" placeholder="Objetivo $"><button class="btn" onclick="addGoal()">Agregar</button></div></div>
+<div class="card"><h2>Plan de retiro</h2><div class="f" style="margin-top:0"><label class="mu">Edad <input type="number" style="width:70px" value="${r.age}" onchange="R2('age',this.value)"></label><label class="mu">Retiro a los <input type="number" style="width:70px" value="${r.ra}" onchange="R2('ra',this.value)"></label><label class="mu">Saldo al 1/1/2027 <input type="number" value="${r.cur||''}" onchange="R2('cur',this.value)"></label><label class="mu">Aporte mensual planificado <input type="number" value="${r.mo||''}" onchange="R2('mo',this.value)"></label><label class="mu">Rendimiento real anual % <input type="number" style="width:70px" value="${r.rate}" onchange="R2('rate',this.value)"></label></div>
+<h2 style="margin:16px 0 4px;font-size:14px">Aportes 2027</h2><p class="mu">Anotá lo que aportaste cada mes. Los meses futuros, en gris, se proyectan con tu aporte planificado. Un mes pasado sin aporte cuenta como $0.</p>
+<div class="sc"><table><thead><tr><th></th>${MN.map(m=>`<th>${m}</th>`).join('')}<th>Año</th></tr></thead><tbody>
+<tr><td class="nm">Aporte</td>${R.rows.map((x,m)=>`<td><input type="number" value="${r.ap[m]||''}" placeholder="${x.pr&&x.a?Math.round(x.a):''}" onchange="RA(${m},this.value)" aria-label="Aporte de ${MN[m]}"></td>`).join('')}<td class="t">${fm(R.tA)}</td></tr>
+<tr><td class="nm">Interés ganado</td>${R.rows.map(x=>`<td class="${x.pr?'mu':''}">${fm(x.it)}</td>`).join('')}<td class="t">${fm(R.tI)}</td></tr>
+<tr class="tt"><td class="nm">Saldo</td>${R.rows.map(x=>`<td class="${x.pr?'mu':''}">${fm(x.b)}</td>`).join('')}<td>${fm(R.fin)}</td></tr></tbody></table></div>
+<p>${R.cm>=0?`Saldo hasta hoy: <b>${fm(R.hoy)}</b> · `:''}Proyección a diciembre de 2027: <b>${fm(R.fin)}</b> (aportes ${fm(R.tA)} + intereses ${fm(R.tI)}).</p>
+<p>A los ${r.ra} años, aportando ${fm(r.mo)} por mes desde 2028, juntarías unos <b>${fm(fv)}</b> (en pesos de hoy, con rendimiento real, es decir por encima de la inflación). Repartido en 25 años de retiro, serían unos <b>${fm(fv/300)}</b> por mes.</p><p class="mu">Es una proyección simple, no una recomendación de inversión.</p></div>`}
+let hm=new Date().getFullYear()*12+new Date().getMonth();
+const pd=n=>String(n).padStart(2,'0'),ymd=d=>d.getFullYear()+'-'+pd(d.getMonth()+1)+'-'+pd(d.getDate());
+const tg=(i,d)=>{const h=D.hab[i];if(h.days[d])delete h.days[d];else h.days[d]=1;save();render()};
+function addHab(){const n=$('#hn').value.trim();if(!n)return;D.hab.push({n,days:{}});save();render()}
+function streak(h){let d=new Date();d.setHours(12);if(!h.days[ymd(d)])d.setDate(d.getDate()-1);let c=0;while(h.days[ymd(d)]){c++;d.setDate(d.getDate()-1)}let b=0,r=0,p=null;Object.keys(h.days).sort().forEach(x=>{const t=new Date(x+'T12:00');r=p&&Math.round((t-p)/864e5)==1?r+1:1;if(r>b)b=r;p=t});return[c,b]}
+function hab(){D.hab=D.hab||[];if(!D.hs){D.hs=1;if(!D.hab.length)D.hab=['Lectura','Estudio de IA','Proyecto online (5 hs por semana)','Casa: instalación eléctrica y supervisar la obra'].map(n=>({n,days:{}}));save()}const y=Math.floor(hm/12),m=hm%12,dim=new Date(y,m+1,0).getDate(),td=ymd(new Date()),pre=y+'-'+pd(m+1);
+return `<div class="card"><div class="f" style="margin:0"><button class="btn" onclick="hm--;render()" aria-label="Mes anterior">‹</button><b>${MN[m]} ${y}</b><button class="btn" onclick="hm++;render()" aria-label="Mes siguiente">›</button></div><p class="mu">Tocá un día para marcarlo. La racha cuenta los días seguidos hasta hoy. Mejor de a pocos hábitos y de a uno por vez.</p>${D.hab.map((x,i)=>{const[c,b]=streak(x),n=Object.keys(x.days).filter(k=>k.startsWith(pre)).length;return `<div style="border-top:1px solid var(--bd);padding:10px 0"><div class="f" style="margin:0"><input value="${esc(x.n)}" onchange="U('hab',${i},'n',this.value)"><span>🔥 <b>${c}</b> ${c==1?'día':'días'}</span><span class="mu">mejor racha ${b} · ${n}/${dim} este mes</span><button class="x" onclick="del('hab',${i})" aria-label="Quitar">×</button></div><div class="hg">${Array.from({length:dim},(_,j)=>{const d=pre+'-'+pd(j+1);return `<button class="dy ${x.days[d]?'on':''} ${d==td?'td0':''}" onclick="tg(${i},'${d}')" aria-label="Día ${j+1}">${j+1}</button>`}).join('')}</div></div>`}).join('')||'<p class="mu">Agregá tu primer hábito.</p>'}<div class="f"><input id="hn" placeholder="Ej: Caminar 30 min"><button class="btn" onclick="addHab()">Agregar hábito</button></div></div>`}
+const fd=d=>d.slice(8)+'/'+d.slice(5,7);
+const PG=()=>(D.pg=D.pg||[]);
+function addPg(){const n=$('#pn').value.trim();if(!n)return;PG().push({n,r:$('#pr').value.trim(),h:'',w:'',due:$('#pdu').value,p:0,lg:[]});save();render()}
+function addAv(i){const t=$('#av'+i).value.trim(),p=$('#ap'+i).value,g=PG()[i];if(!t&&p==='')return;if(p!=='')g.p=Math.max(0,Math.min(100,Math.round(num(p))));g.lg.push({d:ymd(new Date()),t,p:g.p});save();render()}
+function metas(){if(D.obj&&D.obj.length){D.obj.forEach(o=>PG().push({n:o.o||o.r,r:o.r,h:o.h,w:o.w,due:'',p:o.p||0,lg:[]}));D.obj=[];save()}const L=PG();return `<div class="card"><h2>Misión</h2><p class="mu">Tu propósito y los valores que guían tus decisiones.</p><textarea onchange="D.mis=this.value;save()" aria-label="Misión">${esc(D.mis)}</textarea></div><div class="card"><h2>Visión a 5 años</h2><p class="mu">¿Cómo querés que sea tu vida? Soñá en grande, no estimes.</p><textarea onchange="D.vis=this.value;save()" aria-label="Visión">${esc(D.vis)}</textarea></div><div class="card"><h2>Nueva meta personal</h2><p class="mu">Objetivos que no son de plata: casa, estudio, salud, relaciones, proyectos. Lo ideal es 1 a 3 por rol (máximo 7 roles), específicos, medibles y con fecha. Registrá tus avances a medida que los tengas.</p><div class="f"><input id="pn" placeholder="Ej: Terminar la casa"><input id="pr" placeholder="Rol (opcional)" style="width:130px"><label class="mu">Fecha límite <input type="date" id="pdu"></label><button class="btn" onclick="addPg()">Agregar</button></div></div>`+(L.length?'':'<div class="card"><p class="mu">Todavía no tenés metas personales. Agregá la primera arriba.</p></div>')+L.map((g,i)=>{const dl=g.due?Math.ceil((new Date(g.due+'T23:59')-new Date())/864e5):null;return `<div class="card"><div class="f" style="margin:0"><input value="${esc(g.n)}" onchange="U('pg',${i},'n',this.value)" aria-label="Meta"><b>${g.p}%</b><button class="x" onclick="del('pg',${i})" aria-label="Quitar meta">×</button></div><div class="bar" style="margin:8px 0"><i style="width:${g.p}%"></i></div><div class="f" style="margin:0 0 6px"><input placeholder="Rol (ej: Profesional)" value="${esc(g.r||'')}" onchange="U('pg',${i},'r',this.value)" aria-label="Rol"><input style="flex:1" placeholder="Hábito que lo hace posible" value="${esc(g.h||'')}" onchange="U('pg',${i},'h',this.value)" aria-label="Hábito"></div><div class="f" style="margin:0"><input style="flex:1" placeholder="¿Para qué es importante?" value="${esc(g.w)}" onchange="U('pg',${i},'w',this.value)" aria-label="Para qué"><label class="mu">Límite <input type="date" value="${g.due||''}" onchange="U('pg',${i},'due',this.value);render()"></label></div><div class="mu" style="margin-top:6px">${g.p>=100?'¡Meta cumplida!':dl===null?'Sin fecha límite':dl<0?`Se pasó la fecha hace ${-dl} días`:dl==0?'Vence hoy':`Faltan ${dl} días`}</div><div class="f"><input id="av${i}" style="flex:1" placeholder="Registrar un avance (qué hiciste)"><input type="number" id="ap${i}" min="0" max="100" placeholder="Nuevo %" style="width:84px"><button class="btn" onclick="addAv(${i})">Registrar</button></div>${g.lg.slice(-5).reverse().map(l=>`<div class="ev"><span class="d">${fd(l.d)}</span><span class="n">${esc(l.t)||'Actualización'}</span><span class="mu">${l.p}%</span></div>`).join('')}</div>`}).join('')}
+const TABS={res:['Resumen',res],fin:['Finanzas',fin],cal:['Calendario',cal],met:['Metas',metas],hab:['Hábitos',hab]};
+
+function exportData(){
+  const payload={app:'Mi Año 2027',version:1,exportedAt:new Date().toISOString(),data:D};
+  const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(blob),a=document.createElement('a');
+  a.href=url;a.download='mi-ano-2027-respaldo-'+new Date().toISOString().slice(0,10)+'.json';
+  document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
+}
+function importData(event){
+  const file=event.target.files&&event.target.files[0];if(!file)return;
+  const reader=new FileReader();reader.onload=()=>{try{
+    const parsed=JSON.parse(reader.result),candidate=parsed.data||parsed;
+    if(!candidate||!Array.isArray(candidate.inc)||!Array.isArray(candidate.exp)||!Array.isArray(candidate.ev)||!candidate.ret)throw new Error('Formato no reconocido');
+    if(!confirm('Esto reemplazará los datos actuales de Mi Año 2027. ¿Querés continuar?'))return;
+    D=candidate;save();alert('Copia restaurada correctamente.');render();
+  }catch(err){alert('No se pudo restaurar la copia. Verificá que sea un respaldo válido de Mi Año 2027.');}
+  finally{event.target.value='';}};reader.readAsText(file);
+}
+function toggleTheme(){
+  const next=document.documentElement.dataset.theme==='dark'?'light':'dark';
+  document.documentElement.dataset.theme=next;localStorage.setItem('miano2027-theme',next);
+}
+const savedTheme=localStorage.getItem('miano2027-theme');if(savedTheme)document.documentElement.dataset.theme=savedTheme;
+
+function render(){$('#nav').innerHTML=Object.entries(TABS).map(([k,v])=>`<button class="${k==tab?'on':''}" onclick="tab='${k}';render();scrollTo(0,0)">${v[0]}</button>`).join('');$('#app').innerHTML=TABS[tab][1]()}
+render();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>
